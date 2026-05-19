@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ﻿# AdotaPet - API Backend
 
 ![NestJS](https://img.shields.io/badge/NestJS-11.x-E0234E?logo=nestjs&logoColor=white)
@@ -135,3 +136,7 @@ npx prisma studio
 ## Licença
 
 Projeto acadêmico para fins educacionais.
+=======
+# AdotaPet
+Backend da AdotaPet, aplicativo voltado para a Adoção de animais
+>>>>>>> 6a557b94dc28948ebc1f3599d888872eaaae542a
